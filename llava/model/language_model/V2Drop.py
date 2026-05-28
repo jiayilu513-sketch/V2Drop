@@ -127,7 +127,7 @@ class V2DropLlamaModel(LlamaModel):
                 if decoder_layer.self_attn.layer_idx == 0:
                     self.image_token_amount_after_selection = image_token_amount
                 target_layer_indices = {3,17,22}
-                if decoder_layer.self_attn.layer_idx in target_layer_indices and current_hidden_states.size(1) > 1 and self.image_token_amount_after_selection > 0:
+                if decoder_layer.self_attn.layer_idx in target_layer_indices and current_hidden_states.size(1) > 1 and self.image_token_amount_after_selection > 0 and self.prev_hidden_states is not None and self.prev_hidden_states.size(1) >= self.image_token_amount_after_selection + 35:
                     device = hidden_states.device
                     candidate_indices = torch.arange(35, self.image_token_amount_after_selection + 35, device=device)
                     current_candidates = current_hidden_states[:, candidate_indices, :]

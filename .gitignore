@@ -1,0 +1,46 @@
+# Models & weights (downloaded separately)
+models/
+liuhaotian/
+
+# Datasets
+datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large media files
+data/
+*.mp4
+*.avi
+*.mkv
+
+
+# Wandb
+wandb/
+
+# Distribution
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
